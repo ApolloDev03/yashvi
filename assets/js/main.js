@@ -34,3 +34,32 @@ const yeHeroSwiper = new Swiper(".yeHeroSwiper", {
         prevEl: ".ye-swiper-prev",
     },
 });
+
+// product link 
+
+document.addEventListener("DOMContentLoaded", function () {
+    const productLink = document.querySelector(
+        '.ye-dropdown-link[href="product.html"]'
+    );
+
+    if (!productLink) return;
+
+    productLink.addEventListener(
+        "click",
+        function (event) {
+            const clickedOnArrow = event.target.closest(".ye-nav-arrow");
+
+            // Clicking the arrow keeps Bootstrap dropdown behaviour.
+            if (clickedOnArrow) {
+                return;
+            }
+
+            // Clicking Product text opens product.html.
+            event.preventDefault();
+            event.stopImmediatePropagation();
+
+            window.location.href = productLink.href;
+        },
+        true
+    );
+});
