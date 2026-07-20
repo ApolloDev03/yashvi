@@ -635,7 +635,7 @@ a {
     content: "";
     position: absolute;
     inset: 58px 45px 58px 40px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    /* border: 1px solid rgba(255, 255, 255, 0.14); */
     border-radius: 46px;
 }
 
@@ -7147,6 +7147,5299 @@ a.ye-contact-channel:hover {
     .yeplx-image-glow,
     .yeplx-view-btn,
     .yeplx-view-btn b {
+        transition: none;
+    }
+}
+
+/* =========================================
+   UPS Product Detail Section
+   Unique Prefix: yeups-
+========================================= */
+
+.yeups-detail-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(0, 104, 176, 0.08), transparent 24%),
+        radial-gradient(circle at 92% 85%, rgba(0, 104, 176, 0.06), transparent 25%),
+        linear-gradient(180deg, #f7fbfe 0%, #ffffff 50%, #f1f7fb 100%);
+}
+
+.yeups-detail-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================================
+   Image Area
+========================================= */
+
+.yeups-detail-image-wrap {
+    position: relative;
+    padding: 20px;
+}
+
+.yeups-detail-bg-shape {
+    position: absolute;
+    border-radius: 30px;
+    pointer-events: none;
+}
+
+.yeups-shape-one {
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 220px;
+    background: rgba(0, 104, 176, 0.10);
+    border-radius: 40px;
+}
+
+.yeups-shape-two {
+    right: 20px;
+    bottom: 0;
+    width: 160px;
+    height: 160px;
+    background: rgba(0, 104, 176, 0.06);
+    border-radius: 50%;
+}
+
+.yeups-detail-image-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px 30px 85px;
+    border-radius: 32px;
+    background:
+        linear-gradient(145deg, #ffffff 0%, #f2f8fc 100%);
+    border: 1px solid rgba(0, 104, 176, 0.10);
+    box-shadow:
+        0 20px 55px rgba(8, 40, 67, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    text-align: center;
+}
+
+.yeups-detail-main-image {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.18));
+    transition: transform 0.45s ease;
+}
+
+.yeups-detail-image-card:hover .yeups-detail-main-image {
+    transform: translateY(-6px) scale(1.03);
+}
+
+.yeups-detail-floating-box {
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: calc(100% - 50px);
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #06243c, var(--ye-blue));
+    box-shadow: 0 16px 30px rgba(0, 104, 176, 0.22);
+}
+
+.yeups-detail-floating-box h5 {
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.yeups-detail-floating-box p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   Content Area
+========================================= */
+
+.yeups-detail-content {
+    position: relative;
+}
+
+.yeups-detail-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    color: var(--ye-blue);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.yeups-detail-subtitle i {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.10);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.yeups-detail-content h2 {
+    margin: 0 0 22px;
+    color: #0c2438;
+    font-size: 40px;
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeups-detail-content h2 span {
+    color: var(--ye-blue);
+    display: block;
+}
+
+.yeups-detail-content p {
+    margin: 0 0 18px;
+    color: #5f7383;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.yeups-detail-content p strong {
+    color: #122b3e;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+    .yeups-detail-content h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 991px) {
+    .yeups-detail-section {
+        padding: 85px 0;
+    }
+
+    .yeups-detail-image-wrap {
+        max-width: 540px;
+        margin: 0 auto;
+    }
+
+    .yeups-detail-content h2 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 767px) {
+    
+
+    .yeups-detail-content h2 {
+        font-size: 30px;
+    }
+
+    .yeups-detail-content p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 575px) {
+    .yeups-detail-section {
+        padding: 70px 0;
+    }
+
+    .yeups-detail-image-card {
+        padding: 22px 18px 80px;
+        border-radius: 24px;
+    }
+
+    .yeups-detail-floating-box {
+        width: calc(100% - 32px);
+        bottom: 16px;
+        padding: 14px 15px;
+    }
+
+    .yeups-detail-floating-box h5 {
+        font-size: 16px;
+    }
+
+    .yeups-detail-content h2 {
+        font-size: 26px;
+    }
+
+    .yeups-detail-btns {
+        flex-direction: column;
+    }
+
+    .yeups-primary-btn,
+    .yeups-outline-btn {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   UPS Types Tab Section
+   Unique Prefix: yeut-
+========================================= */
+
+.yeut-section {
+    position: relative;
+    padding: 0 0 60px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 8% 20%,
+            rgba(0, 104, 176, 0.09),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 92% 80%,
+            rgba(35, 174, 255, 0.08),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fd 0%,
+            #ffffff 50%,
+            #eef6fb 100%
+        );
+}
+
+.yeut-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* Background */
+
+.yeut-bg-pattern {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.45;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 12%,
+        #000 88%,
+        transparent
+    );
+}
+
+.yeut-bg-glow {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeut-glow-one {
+    top: 140px;
+    left: -160px;
+    width: 340px;
+    height: 340px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeut-glow-two {
+    right: -140px;
+    bottom: 90px;
+    width: 290px;
+    height: 290px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Heading
+========================================= */
+
+.yeut-heading {
+    max-width: 790px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yeut-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    padding: 9px 18px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.14);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeut-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeut-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeut-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #697c8c;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Main Tab Layout
+========================================= */
+
+.yeut-tab-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 0.36fr) minmax(0, 0.64fr);
+    align-items: stretch;
+    gap: 28px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   Left Navigation
+========================================= */
+
+.yeut-tab-navigation {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 10% 0%,
+            rgba(45, 177, 255, 0.18),
+            transparent 32%
+        ),
+        linear-gradient(
+            145deg,
+            #03101d 0%,
+            #06243a 54%,
+            #020a12 100%
+        );
+    box-shadow: 0 28px 65px rgba(5, 30, 49, 0.24);
+}
+
+.yeut-tab-navigation::before {
+    content: "";
+    position: absolute;
+    right: -105px;
+    bottom: -115px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(64, 184, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 30px rgba(64, 184, 255, 0.025),
+        0 0 0 60px rgba(64, 184, 255, 0.018);
+}
+
+.yeut-navigation-head {
+    position: relative;
+    z-index: 2;
+    padding: 4px 5px 22px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.yeut-navigation-head span {
+    display: block;
+    margin-bottom: 5px;
+    color: #38aff8;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+
+.yeut-navigation-head strong {
+    display: block;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+/* Tab Buttons */
+
+.yeut-tab-button {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 31px;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    min-height: 83px;
+    margin-top: 10px;
+    padding: 13px 14px;
+    color: inherit;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.075);
+    border-radius: 19px;
+    background: rgba(255, 255, 255, 0.045);
+    cursor: pointer;
+    transition:
+        background 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeut-tab-button::before {
+    content: "";
+    position: absolute;
+    top: 13px;
+    bottom: 13px;
+    left: 0;
+    width: 4px;
+    border-radius: 0 5px 5px 0;
+    background: #35b3ff;
+    opacity: 0;
+    transform: scaleY(0);
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+}
+
+.yeut-tab-button:hover {
+    border-color: rgba(57, 178, 255, 0.22);
+    background: rgba(52, 174, 255, 0.09);
+    transform: translateX(4px);
+}
+
+.yeut-tab-button.active {
+    border-color: rgba(54, 178, 255, 0.32);
+    background:
+        linear-gradient(
+            135deg,
+            rgba(17, 125, 198, 0.35),
+            rgba(46, 178, 255, 0.12)
+        );
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.yeut-tab-button.active::before {
+    opacity: 1;
+    transform: scaleY(1);
+}
+
+/* Tab Number */
+
+.yeut-tab-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: #5dbfff;
+    font-size: 12px;
+    font-weight: 900;
+    border: 1px solid rgba(70, 185, 255, 0.17);
+    border-radius: 14px;
+    background: rgba(48, 175, 255, 0.08);
+    transition:
+        color 0.35s ease,
+        background 0.35s ease;
+}
+
+.yeut-tab-button.active .yeut-tab-number {
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #0877c6,
+        #35b4ff
+    );
+    box-shadow: 0 9px 20px rgba(0, 132, 224, 0.25);
+}
+
+/* Tab Text */
+
+.yeut-tab-name {
+    min-width: 0;
+}
+
+.yeut-tab-name small {
+    display: block;
+    margin-bottom: 4px;
+    color: rgba(204, 224, 239, 0.52);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.yeut-tab-name strong {
+    display: block;
+    color: rgba(241, 248, 253, 0.86);
+    font-size: 15px;
+    line-height: 1.35;
+    font-weight: 900;
+}
+
+.yeut-tab-button.active .yeut-tab-name strong {
+    color: #ffffff;
+}
+
+/* Navigation Footer */
+
+.yeut-navigation-footer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: auto;
+    padding: 24px 6px 4px;
+    color: rgba(219, 235, 246, 0.58);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.yeut-footer-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #3ab5ff;
+    box-shadow: 0 0 12px rgba(58, 181, 255, 0.85);
+}
+
+/* =========================================
+   Right Dynamic Content
+========================================= */
+
+.yeut-tab-content {
+    min-width: 0;
+}
+
+.yeut-tab-panel {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(9, 63, 100, 0.09);
+    border-radius: 30px;
+    background: #ffffff;
+    box-shadow:
+        0 24px 58px rgba(8, 40, 67, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    animation: yeutPanelEnter 0.48s ease;
+}
+
+.yeut-tab-panel[hidden] {
+    display: none;
+}
+
+@keyframes yeutPanelEnter {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Product Image Area */
+
+.yeut-product-image-area {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 430px;
+    padding: 65px 45px 38px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            145deg,
+            #f9fcfe 0%,
+            #ecf5fa 52%,
+            #e3eef5 100%
+        );
+}
+
+.yeut-product-image-area::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 42px solid rgba(0, 104, 176, 0.045);
+}
+
+.yeut-product-image-area::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+}
+
+.yeut-image-glow {
+    position: absolute;
+    top: 53%;
+    left: 50%;
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(0, 104, 176, 0.14),
+        rgba(0, 104, 176, 0.035) 48%,
+        transparent 70%
+    );
+    transform: translate(-50%, -50%);
+}
+
+/* Product Image */
+
+.yeut-product-image {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 440px;
+    max-height: 320px;
+    object-fit: contain;
+    filter: drop-shadow(0 28px 23px rgba(8, 39, 60, 0.23));
+    transition:
+        transform 0.45s ease,
+        filter 0.45s ease;
+}
+
+.yeut-tab-panel:hover .yeut-product-image {
+    transform: translateY(-7px) scale(1.025);
+    filter: drop-shadow(0 34px 27px rgba(8, 39, 60, 0.27));
+}
+
+/* Description */
+
+.yeut-product-description {
+    position: relative;
+    padding: 32px 35px 36px;
+    background: #ffffff;
+}
+
+.yeut-product-type {
+    display: block;
+    margin-bottom: 11px;
+    color: #0d2b42;
+    font-size: 25px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeut-product-description p {
+    margin: 0;
+    color: #657989;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeut-heading h2 {
+        font-size: 41px;
+    }
+
+    .yeut-tab-layout {
+        grid-template-columns: minmax(285px, 0.38fr) minmax(0, 0.62fr);
+    }
+
+    .yeut-product-image-area {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeut-section {
+        padding: 85px 0;
+    }
+
+    .yeut-heading {
+        margin-bottom: 48px;
+    }
+
+    .yeut-heading h2 {
+        font-size: 37px;
+    }
+
+    .yeut-tab-layout {
+        grid-template-columns: 1fr;
+        max-width: 760px;
+    }
+
+    .yeut-tab-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .yeut-navigation-head,
+    .yeut-navigation-footer {
+        grid-column: 1 / -1;
+    }
+
+    .yeut-tab-button {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeut-tab-navigation {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .yeut-tab-button {
+        margin-top: 9px;
+    }
+
+    .yeut-product-image-area {
+        min-height: 350px;
+        padding: 62px 30px 32px;
+    }
+
+    .yeut-product-image {
+        max-width: 360px;
+        max-height: 270px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeut-section {
+        padding: 70px 0;
+    }
+
+    .yeut-heading {
+        margin-bottom: 40px;
+    }
+
+    .yeut-heading h2 {
+        font-size: 31px;
+    }
+
+    .yeut-heading p {
+        font-size: 15px;
+    }
+
+    .yeut-tab-navigation {
+        padding: 17px;
+        border-radius: 23px;
+    }
+
+    .yeut-navigation-head strong {
+        font-size: 21px;
+    }
+
+    .yeut-tab-button {
+        grid-template-columns: 40px minmax(0, 1fr) 29px;
+        min-height: 76px;
+        padding: 11px 12px;
+        border-radius: 16px;
+    }
+
+    .yeut-tab-number {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .yeut-tab-name strong {
+        font-size: 14px;
+    }
+
+    .yeut-tab-panel {
+        border-radius: 23px;
+    }
+
+    .yeut-product-image-area {
+        min-height: 300px;
+        padding: 65px 20px 25px;
+    }
+
+    .yeut-product-image {
+        max-width: 290px;
+        max-height: 225px;
+    }
+
+    .yeut-product-description {
+        padding: 25px 21px 28px;
+    }
+
+    .yeut-product-type {
+        font-size: 21px;
+    }
+
+    .yeut-product-description p {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yeut-tab-panel {
+        animation: none;
+    }
+
+    .yeut-tab-button,
+    .yeut-product-image {
+        transition: none;
+    }
+}
+
+/* =========================================
+   UPS Additional Information
+   Unique Prefix: yeupsinfo-
+========================================= */
+
+.yeupsinfo-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 8% 18%,
+            rgba(0, 104, 176, 0.08),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 92% 82%,
+            rgba(41, 177, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f5f9fc 0%,
+            #ffffff 50%,
+            #eff6fa 100%
+        );
+}
+
+.yeupsinfo-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* Background Pattern */
+
+.yeupsinfo-grid-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.42;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 12%,
+        #000 88%,
+        transparent
+    );
+}
+
+.yeupsinfo-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeupsinfo-circle-left {
+    top: 170px;
+    left: -150px;
+    width: 320px;
+    height: 320px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeupsinfo-circle-right {
+    right: -130px;
+    bottom: 100px;
+    width: 285px;
+    height: 285px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Heading
+========================================= */
+
+.yeupsinfo-heading {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yeupsinfo-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 17px;
+    padding: 9px 17px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.13);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeupsinfo-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeupsinfo-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeupsinfo-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #687b8b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+
+
+
+
+/* =========================================
+   Brand Card
+========================================= */
+
+.yeupsinfo-brand-card {
+    position: relative;
+    height: 100%;
+    padding: 31px 28px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow:
+        0 20px 50px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsinfo-brand-card::before {
+    content: "";
+    position: absolute;
+    top: -75px;
+    right: -75px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(0, 104, 176, 0.11),
+        transparent 70%
+    );
+}
+
+.yeupsinfo-brand-top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 27px;
+}
+
+.yeupsinfo-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 63px;
+    height: 63px;
+    color: #ffffff;
+    font-size: 23px;
+    border-radius: 19px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue),
+        #31b2ff
+    );
+    box-shadow: 0 14px 27px rgba(0, 104, 176, 0.24);
+}
+
+.yeupsinfo-brand-card h3,
+.yeupsinfo-application-card h3 {
+    margin: 0 0 15px;
+    color: #0d273b;
+    font-size: 27px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeupsinfo-brand-card > p {
+    margin: 0;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+
+/* =========================================
+   Application Card
+========================================= */
+
+.yeupsinfo-application-card {
+    position: relative;
+    height: 100%;
+    padding: 31px 30px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow:
+        0 20px 50px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsinfo-application-card::before {
+    content: "";
+    position: absolute;
+    right: -90px;
+    bottom: -100px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 45px solid rgba(0, 104, 176, 0.035);
+}
+
+.yeupsinfo-application-header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.yeupsinfo-application-intro {
+    position: relative;
+    z-index: 2;
+    max-width: 730px;
+    margin: 0;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Application Grid */
+
+.yeupsinfo-application-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.yeupsinfo-application-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 61px;
+    padding: 11px 12px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 16px;
+    background: #f7fafc;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeupsinfo-application-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 104, 176, 0.19);
+    background: #ffffff;
+    box-shadow: 0 12px 25px rgba(8, 40, 67, 0.08);
+}
+
+.yeupsinfo-application-item i {
+    flex: 0 0 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 11px;
+    background: linear-gradient(
+        135deg,
+        #082a45,
+        var(--ye-blue)
+    );
+}
+
+.yeupsinfo-application-item span {
+    color: #284357;
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 800;
+}
+
+/* Benefit Strip */
+
+.yeupsinfo-application-benefit {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 24px;
+    overflow: hidden;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.11);
+    box-shadow: 0 15px 35px rgba(4, 31, 51, 0.15);
+}
+
+.yeupsinfo-application-benefit > div {
+    padding: 17px;
+    background: linear-gradient(
+        135deg,
+        #041523,
+        #08314f
+    );
+}
+
+.yeupsinfo-application-benefit strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.yeupsinfo-application-benefit span {
+    display: block;
+    color: rgba(224, 238, 247, 0.63);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   Simple Why Choose Us
+========================================= */
+
+.yeupsinfo-why-card {
+    position: relative;
+    max-width: 1050px;
+    margin: 30px auto 0;
+    padding: 48px 50px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 104, 176, 0.12);
+    border-radius: 26px;
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #f3f9fd 100%
+        );
+    box-shadow: 0 20px 50px rgba(8, 40, 67, 0.08);
+}
+
+/* Blue top line */
+
+.yeupsinfo-why-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50px;
+    width: 95px;
+    height: 4px;
+    border-radius: 0 0 10px 10px;
+    background: linear-gradient(
+        90deg,
+        var(--ye-blue),
+        #38b5ff
+    );
+}
+
+/* Soft decorative circle */
+
+.yeupsinfo-why-card::after {
+    content: "";
+    position: absolute;
+    right: -90px;
+    bottom: -100px;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.05);
+    pointer-events: none;
+}
+
+.yeupsinfo-why-tag {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    margin-bottom: 13px;
+    color: var(--ye-blue);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsinfo-why-card h3 {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 34px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeupsinfo-why-card h3 span {
+    color: var(--ye-blue);
+}
+
+.yeupsinfo-why-card p {
+    position: relative;
+    z-index: 2;
+    max-width: 920px;
+    margin: 0;
+    color: #647888;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .yeupsinfo-why-card {
+        padding: 38px 30px;
+        border-radius: 22px;
+    }
+
+    .yeupsinfo-why-card::before {
+        left: 30px;
+    }
+
+    .yeupsinfo-why-card h3 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 575px) {
+    .yeupsinfo-why-card {
+        margin-top: 24px;
+        padding: 34px 22px;
+    }
+
+    .yeupsinfo-why-card::before {
+        left: 22px;
+        width: 75px;
+    }
+
+    .yeupsinfo-why-card h3 {
+        font-size: 24px;
+    }
+
+    .yeupsinfo-why-card p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+}
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+    .yeupsinfo-heading h2 {
+        font-size: 41px;
+    }
+
+    .yeupsinfo-application-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 991px) {
+    .yeupsinfo-section {
+        padding: 85px 0;
+    }
+
+    .yeupsinfo-heading {
+        margin-bottom: 48px;
+    }
+
+    .yeupsinfo-heading h2 {
+        font-size: 37px;
+    }
+
+    .yeupsinfo-application-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 767px) {
+    .yeupsinfo-application-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .yeupsinfo-application-benefit {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .yeupsinfo-section {
+        padding: 70px 0;
+    }
+
+    .yeupsinfo-heading {
+        margin-bottom: 40px;
+    }
+
+    .yeupsinfo-heading h2 {
+        font-size: 31px;
+    }
+
+    .yeupsinfo-heading p {
+        font-size: 15px;
+    }
+
+    .yeupsinfo-brand-card,
+    .yeupsinfo-application-card {
+        padding: 24px 20px;
+        border-radius: 22px;
+    }
+
+    .yeupsinfo-brand-card h3,
+    .yeupsinfo-application-card h3 {
+        font-size: 23px;
+    }
+
+    .yeupsinfo-application-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsinfo-application-item {
+        min-height: 58px;
+    }
+
+    .yeupsinfo-why-content h3 {
+        font-size: 27px;
+    }
+
+    .yeupsinfo-why-item {
+        grid-template-columns: 43px minmax(0, 1fr);
+        padding: 15px;
+    }
+
+    .yeupsinfo-why-number {
+        width: 43px;
+        height: 43px;
+        border-radius: 13px;
+    }
+}
+
+/* =========================================
+   UPS FAQ Section
+   Unique Prefix: yeufaq-
+========================================= */
+
+.yeufaq-section {
+    position: relative;
+    padding: 0px 0 60px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 8% 18%, rgba(0, 104, 176, 0.08), transparent 26%),
+        radial-gradient(circle at 92% 82%, rgba(34, 174, 255, 0.07), transparent 24%),
+        linear-gradient(135deg, #f6fafc 0%, #ffffff 50%, #eef6fb 100%);
+}
+
+.yeufaq-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Decorative shapes */
+
+.yeufaq-bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeufaq-shape-one {
+    top: 120px;
+    left: -150px;
+    width: 300px;
+    height: 300px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeufaq-shape-two {
+    right: -120px;
+    bottom: 90px;
+    width: 260px;
+    height: 260px;
+    border: 50px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Left Heading
+========================================= */
+
+.yeufaq-heading {
+    position: sticky;
+    top: 120px;
+}
+
+.yeufaq-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 9px 17px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.12);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeufaq-heading h2 {
+    margin: 0 0 16px;
+    color: #0d2438;
+    font-size: 44px;
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeufaq-heading h2 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeufaq-heading p {
+    max-width: 330px;
+    margin: 0;
+    color: #687b8b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   Accordion
+========================================= */
+
+.yeufaq-accordion {
+    display: grid;
+    gap: 16px;
+}
+
+.yeufaq-item {
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.08);
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow:
+        0 16px 40px rgba(8, 40, 67, 0.07),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.yeufaq-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 104, 176, 0.18);
+    box-shadow:
+        0 20px 45px rgba(8, 40, 67, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeufaq-item.active {
+    border-color: rgba(0, 104, 176, 0.20);
+}
+
+/* Question */
+
+.yeufaq-question {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) 46px;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 24px;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+}
+
+.yeufaq-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    color: var(--ye-blue);
+    font-size: 13px;
+    font-weight: 900;
+    border-radius: 18px;
+    background: rgba(0, 104, 176, 0.08);
+    border: 1px solid rgba(0, 104, 176, 0.10);
+}
+
+.yeufaq-question-text {
+    color: #12293d;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 900;
+}
+
+.yeufaq-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #08253e, var(--ye-blue));
+    transition: transform 0.35s ease;
+}
+
+.yeufaq-item.active .yeufaq-icon {
+    transform: rotate(45deg);
+}
+
+/* Answer */
+
+.yeufaq-answer {
+    display: none;
+    padding: 0 24px 22px 96px;
+}
+
+.yeufaq-answer p {
+    margin: 0;
+    color: #657989;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 991px) {
+    .yeufaq-section {
+        padding: 85px 0;
+    }
+
+    .yeufaq-heading {
+        position: relative;
+        top: auto;
+        margin-bottom: 10px;
+    }
+
+    .yeufaq-heading h2 {
+        font-size: 36px;
+    }
+
+    .yeufaq-heading p {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .yeufaq-question {
+        grid-template-columns: 48px minmax(0, 1fr) 40px;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .yeufaq-number {
+        width: 48px;
+        height: 48px;
+        border-radius: 15px;
+    }
+
+    .yeufaq-question-text {
+        font-size: 16px;
+    }
+
+    .yeufaq-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+    }
+
+    .yeufaq-answer {
+        padding: 0 18px 18px 78px;
+    }
+}
+
+@media (max-width: 575px) {
+    .yeufaq-section {
+        padding: 70px 0;
+    }
+
+    .yeufaq-heading h2 {
+        font-size: 30px;
+    }
+
+    .yeufaq-heading p {
+        font-size: 14px;
+    }
+
+    .yeufaq-item {
+        border-radius: 18px;
+    }
+
+    .yeufaq-question {
+        grid-template-columns: 42px minmax(0, 1fr) 34px;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .yeufaq-number {
+        width: 42px;
+        height: 42px;
+        font-size: 11px;
+        border-radius: 13px;
+    }
+
+    .yeufaq-question-text {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .yeufaq-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+        border-radius: 10px;
+    }
+
+    .yeufaq-answer {
+        padding: 0 16px 16px 16px;
+    }
+
+    .yeufaq-answer p {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   Accessories & Spares Content
+========================================= */
+
+.yeupsinfo-accessory-featured {
+    display: flex;
+    flex-direction: column;
+}
+
+.yeupsinfo-accessory-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.yeupsinfo-accessory-featured > p {
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Featured accessory details */
+
+.yeupsinfo-featured-visual {
+    position: relative;
+    display: grid;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 27px;
+}
+
+.yeupsinfo-featured-line {
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin-bottom: 2px;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 104, 176, 0.18),
+        rgba(0, 104, 176, 0.03)
+    );
+}
+
+.yeupsinfo-featured-visual > div {
+    position: relative;
+    padding: 14px 15px 14px 45px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 15px;
+    background: #f6fafc;
+}
+
+.yeupsinfo-featured-visual > div::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    width: 10px;
+    height: 10px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    background: var(--ye-blue);
+    box-shadow: 0 0 0 4px rgba(0, 104, 176, 0.1);
+    transform: translateY(-50%);
+}
+
+.yeupsinfo-featured-visual strong {
+    display: block;
+    margin-bottom: 2px;
+    color: #17364d;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+.yeupsinfo-featured-visual small {
+    display: block;
+    color: #7a8b98;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   Right Accessories Card
+========================================= */
+
+.yeupsinfo-accessories-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.yeupsinfo-accessory-main-number {
+    color: rgba(0, 104, 176, 0.09);
+    font-size: 64px;
+    line-height: 1;
+    font-weight: 900;
+}
+
+/* Accessories grid */
+
+.yeupsinfo-accessory-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 26px;
+}
+
+.yeupsinfo-accessory-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 54px minmax(0, 1fr);
+    gap: 15px;
+    min-height: 205px;
+    padding: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 104, 176, 0.085);
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f5f9fc 100%
+        );
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeupsinfo-accessory-item::after {
+    content: "";
+    position: absolute;
+    right: -35px;
+    bottom: -40px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.035);
+    pointer-events: none;
+}
+
+.yeupsinfo-accessory-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 104, 176, 0.18);
+    box-shadow: 0 16px 32px rgba(8, 40, 67, 0.09);
+}
+
+/* Accessory icon */
+
+.yeupsinfo-accessory-icon {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    color: #ffffff;
+    font-size: 18px;
+    border-radius: 17px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+    box-shadow: 0 12px 23px rgba(0, 104, 176, 0.2);
+    transition: transform 0.35s ease;
+}
+
+.yeupsinfo-accessory-item:hover .yeupsinfo-accessory-icon {
+    transform: rotate(-5deg) scale(1.05);
+}
+
+/* Accessory content */
+
+.yeupsinfo-accessory-content {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsinfo-accessory-content h4 {
+    margin: 0 0 9px;
+    color: #102d43;
+    font-size: 17px;
+    line-height: 1.35;
+    font-weight: 900;
+}
+
+.yeupsinfo-accessory-content p {
+    margin: 0;
+    color: #6c7f8e;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeupsinfo-accessory-item {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 12px;
+        padding: 17px;
+    }
+
+    .yeupsinfo-accessory-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 16px;
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeupsinfo-accessory-featured {
+        min-height: auto;
+    }
+
+    .yeupsinfo-accessory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeupsinfo-accessory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsinfo-accessory-item {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeupsinfo-accessory-main-number {
+        display: none;
+    }
+
+    .yeupsinfo-accessory-item {
+        grid-template-columns: 45px minmax(0, 1fr);
+        padding: 16px;
+        border-radius: 17px;
+    }
+
+    .yeupsinfo-accessory-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 15px;
+        border-radius: 14px;
+    }
+
+    .yeupsinfo-accessory-content h4 {
+        font-size: 16px;
+    }
+
+    .yeupsinfo-accessory-content p {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   Isolation Transformer Benefits & Support
+   Unique Prefix: yeithelp-
+========================================= */
+
+.yeithelp-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 7% 15%,
+            rgba(0, 104, 176, 0.08),
+            transparent 26%
+        ),
+        radial-gradient(
+            circle at 94% 85%,
+            rgba(42, 178, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fc 0%,
+            #ffffff 48%,
+            #eef6fa 100%
+        );
+}
+
+.yeithelp-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================================
+   Background
+========================================= */
+
+.yeithelp-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.45;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 12%,
+        #000 88%,
+        transparent
+    );
+}
+
+.yeithelp-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeithelp-decoration-one {
+    top: 120px;
+    left: -150px;
+    width: 310px;
+    height: 310px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeithelp-decoration-two {
+    right: -125px;
+    bottom: 70px;
+    width: 270px;
+    height: 270px;
+    border: 52px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Main Layout
+========================================= */
+
+.yeithelp-main-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid rgba(9, 61, 97, 0.09);
+    border-radius: 32px;
+    background: #ffffff;
+    box-shadow:
+        0 26px 65px rgba(7, 38, 61, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* =========================================
+   Left Side
+========================================= */
+
+.yeithelp-advantages {
+    position: relative;
+    padding: 28px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f6fafc 100%
+        );
+}
+
+.yeithelp-heading {
+    max-width: 650px;
+    margin-bottom: 32px;
+}
+
+.yeithelp-small-title {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--ye-blue);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeithelp-heading h2 {
+    margin: 0 0 17px;
+    color: #0c2438;
+    font-size: 38px;
+    line-height: 1.22;
+    font-weight: 900;
+    letter-spacing: -0.7px;
+}
+
+.yeithelp-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeithelp-heading > p {
+    margin: 0;
+    color: #687b8b;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Advantage Points
+========================================= */
+
+.yeithelp-advantage-list {
+    position: relative;
+    display: grid;
+    gap: 13px;
+}
+
+.yeithelp-advantage-list::before {
+    content: "";
+    position: absolute;
+    top: 32px;
+    bottom: 32px;
+    left: 29px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 104, 176, 0.12),
+        rgba(0, 104, 176, 0.35),
+        rgba(0, 104, 176, 0.12)
+    );
+}
+
+.yeithelp-advantage-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 59px minmax(0, 1fr);
+    gap: 17px;
+    align-items: flex-start;
+    padding: 18px;
+    border: 1px solid rgba(0, 104, 176, 0.075);
+    border-radius: 19px;
+    background: rgba(255, 255, 255, 0.88);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+}
+
+.yeithelp-advantage-item:hover {
+    transform: translateX(6px);
+    border-color: rgba(0, 104, 176, 0.18);
+    background: #ffffff;
+    box-shadow: 0 14px 29px rgba(8, 40, 67, 0.08);
+}
+
+/* No icons — number only */
+
+.yeithelp-advantage-number {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 59px;
+    height: 59px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    border: 6px solid #ffffff;
+    border-radius: 17px;
+    background:
+        linear-gradient(
+            135deg,
+            #06243c,
+            var(--ye-blue),
+            #35b4ff
+        );
+    box-shadow: 0 10px 21px rgba(0, 104, 176, 0.21);
+}
+
+.yeithelp-advantage-content {
+    padding-top: 2px;
+}
+
+.yeithelp-advantage-content h3 {
+    margin: 0 0 7px;
+    color: #14334a;
+    font-size: 17px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+.yeithelp-advantage-content p {
+    margin: 0;
+    color: #6b7e8d;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   Right Assistance Side
+========================================= */
+
+.yeithelp-assistance {
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            rgba(55, 184, 255, 0.20),
+            transparent 30%
+        ),
+        linear-gradient(
+            150deg,
+            #03101c 0%,
+            #082d49 54%,
+            #020a11 100%
+        );
+}
+
+.yeithelp-assistance::before {
+    content: "";
+    position: absolute;
+    top: -95px;
+    right: -95px;
+    width: 245px;
+    height: 245px;
+    border: 1px solid rgba(73, 190, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 32px rgba(62, 184, 255, 0.025),
+        0 0 0 65px rgba(62, 184, 255, 0.015);
+}
+
+.yeithelp-assistance::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    background: linear-gradient(
+        90deg,
+        #35b4ff,
+        var(--ye-blue),
+        #ffffff
+    );
+}
+
+.yeithelp-assistance-inner {
+    position: relative;
+    z-index: 2;
+    align-self: center;
+    padding: 50px 44px;
+}
+
+.yeithelp-assistance-label {
+    display: inline-flex;
+    margin-bottom: 16px;
+    padding: 8px 14px;
+    color: #62c4ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(86, 192, 255, 0.18);
+    border-radius: 50px;
+    background: rgba(60, 180, 250, 0.08);
+}
+
+.yeithelp-assistance h2 {
+    margin: 0 0 28px;
+    color: #ffffff;
+    font-size: 34px;
+    line-height: 1.27;
+    font-weight: 900;
+    letter-spacing: -0.6px;
+}
+
+.yeithelp-assistance h2 span {
+    display: block;
+    margin-top: 5px;
+    color: #42b7fb;
+}
+
+.yeithelp-assistance-content {
+    position: relative;
+    padding-left: 20px;
+    border-left: 2px solid rgba(62, 184, 251, 0.31);
+}
+
+.yeithelp-assistance-content p {
+    margin: 0 0 20px;
+    color: rgba(222, 237, 247, 0.72);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.yeithelp-assistance-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeithelp-main-card {
+        grid-template-columns: minmax(0, 1.1fr) minmax(330px, 0.9fr);
+    }
+
+    .yeithelp-advantages {
+        padding: 40px;
+    }
+
+    .yeithelp-assistance-inner {
+        padding: 44px 35px;
+    }
+
+    .yeithelp-heading h2 {
+        font-size: 34px;
+    }
+
+    .yeithelp-assistance h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeithelp-section {
+        padding: 85px 0;
+    }
+
+    .yeithelp-main-card {
+        grid-template-columns: 1fr;
+        max-width: 760px;
+    }
+
+    .yeithelp-assistance-inner {
+        padding: 45px 40px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeithelp-advantages {
+        padding: 34px 28px;
+    }
+
+    .yeithelp-heading h2 {
+        font-size: 30px;
+    }
+
+    .yeithelp-assistance-inner {
+        padding: 38px 28px;
+    }
+
+    .yeithelp-assistance h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeithelp-section {
+        padding: 70px 0;
+    }
+
+    .yeithelp-main-card {
+        border-radius: 23px;
+    }
+
+    .yeithelp-advantages {
+        padding: 29px 19px;
+    }
+
+    .yeithelp-heading {
+        margin-bottom: 25px;
+    }
+
+    .yeithelp-heading h2 {
+        font-size: 26px;
+    }
+
+    .yeithelp-heading > p {
+        font-size: 14px;
+    }
+
+    .yeithelp-advantage-list::before {
+        left: 23px;
+    }
+
+    .yeithelp-advantage-item {
+        grid-template-columns: 47px minmax(0, 1fr);
+        gap: 13px;
+        padding: 15px;
+        border-radius: 16px;
+    }
+
+    .yeithelp-advantage-number {
+        width: 47px;
+        height: 47px;
+        border-width: 5px;
+        border-radius: 14px;
+    }
+
+    .yeithelp-advantage-content h3 {
+        font-size: 15px;
+    }
+
+    .yeithelp-advantage-content p {
+        font-size: 12px;
+    }
+
+    .yeithelp-assistance-inner {
+        padding: 35px 21px 40px;
+    }
+
+    .yeithelp-assistance h2 {
+        font-size: 25px;
+    }
+
+    .yeithelp-assistance-content {
+        padding-left: 15px;
+    }
+
+    .yeithelp-assistance-content p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yeithelp-advantage-item {
+        transition: none;
+    }
+}
+
+/* =========================================
+   UPS Installation Information Section
+   Unique Prefix: yeupsi-
+========================================= */
+
+.yeupsi-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 8% 18%,
+            rgba(0, 104, 176, 0.08),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 92% 84%,
+            rgba(45, 179, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fc 0%,
+            #ffffff 50%,
+            #eef6fb 100%
+        );
+}
+
+.yeupsi-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================================
+   Background Decorations
+========================================= */
+
+.yeupsi-grid-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.42;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 10%,
+        #000 90%,
+        transparent
+    );
+}
+
+.yeupsi-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeupsi-circle-one {
+    top: 130px;
+    left: -160px;
+    width: 330px;
+    height: 330px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeupsi-circle-two {
+    right: -130px;
+    bottom: 100px;
+    width: 280px;
+    height: 280px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Section Heading
+========================================= */
+
+.yeupsi-heading {
+    max-width: 790px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yeupsi-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    padding: 9px 18px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.13);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeupsi-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeupsi-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeupsi-heading p {
+    max-width: 660px;
+    margin: 0 auto;
+    color: #687b8b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Main Layout
+========================================= */
+
+.yeupsi-main-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.92fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* =========================================
+   Importance Card
+========================================= */
+
+.yeupsi-importance-card {
+    position: relative;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f5f9fc 100%
+        );
+    box-shadow:
+        0 22px 55px rgba(8, 40, 67, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsi-importance-card::before {
+    content: "";
+    position: absolute;
+    top: -90px;
+    right: -90px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.045);
+}
+
+.yeupsi-card-heading,
+.yeupsi-main-description,
+.yeupsi-benefit-heading,
+.yeupsi-benefit-grid {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsi-card-label {
+    display: block;
+    margin-bottom: 11px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsi-card-heading h3 {
+    margin: 0 0 20px;
+    color: #0d273b;
+    font-size: 34px;
+    line-height: 1.28;
+    font-weight: 900;
+}
+
+.yeupsi-card-heading h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeupsi-main-description {
+    margin: 0 0 16px;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.yeupsi-benefit-heading {
+    margin: 27px 0 16px;
+    color: #17364d;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+/* Benefits */
+
+.yeupsi-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.yeupsi-benefit-item {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    min-height: 68px;
+    padding: 12px 14px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeupsi-benefit-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 104, 176, 0.19);
+    box-shadow: 0 13px 27px rgba(8, 40, 67, 0.08);
+}
+
+.yeupsi-benefit-item span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 900;
+    border-radius: 13px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue)
+    );
+}
+
+.yeupsi-benefit-item strong {
+    color: #284357;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 900;
+}
+
+/* =========================================
+   Installation Process
+========================================= */
+
+.yeupsi-process-card {
+    position: relative;
+    padding: 42px 35px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            rgba(55, 184, 255, 0.20),
+            transparent 30%
+        ),
+        linear-gradient(
+            150deg,
+            #03101c 0%,
+            #082d49 54%,
+            #020a11 100%
+        );
+    box-shadow: 0 27px 65px rgba(4, 29, 47, 0.23);
+}
+
+.yeupsi-process-card::before {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: -105px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(73, 190, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 32px rgba(62, 184, 255, 0.025),
+        0 0 0 65px rgba(62, 184, 255, 0.015);
+}
+
+.yeupsi-process-heading,
+.yeupsi-process-list {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsi-process-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4ebaff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsi-process-heading h3 {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-size: 31px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeupsi-process-heading p {
+    margin: 0;
+    color: rgba(222, 237, 247, 0.68);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.yeupsi-process-list {
+    display: grid;
+    gap: 13px;
+    margin-top: 27px;
+}
+
+.yeupsi-process-item {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: flex-start;
+    gap: 14px;
+    padding: 17px;
+    border: 1px solid rgba(255, 255, 255, 0.085);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
+}
+
+.yeupsi-process-item:hover {
+    transform: translateX(5px);
+    border-color: rgba(61, 180, 255, 0.26);
+    background: rgba(44, 168, 247, 0.09);
+}
+
+.yeupsi-process-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    border-radius: 15px;
+    background: linear-gradient(
+        135deg,
+        #0875c3,
+        #36b5ff
+    );
+    box-shadow: 0 11px 22px rgba(0, 131, 221, 0.24);
+}
+
+.yeupsi-process-item h4 {
+    margin: 0 0 6px;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+.yeupsi-process-item p {
+    margin: 0;
+    color: rgba(218, 234, 245, 0.64);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   Installation Locations
+========================================= */
+
+.yeupsi-location-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(300px, 0.38fr) minmax(0, 0.62fr);
+    gap: 35px;
+    align-items: center;
+    margin-top: 28px;
+    padding: 38px 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow:
+        0 20px 50px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsi-location-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: linear-gradient(
+        to bottom,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+}
+
+.yeupsi-location-content,
+.yeupsi-location-list {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsi-location-label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsi-location-content h3 {
+    margin: 0 0 13px;
+    color: #0d273b;
+    font-size: 28px;
+    line-height: 1.32;
+    font-weight: 900;
+}
+
+.yeupsi-location-content h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeupsi-location-content p {
+    margin: 0;
+    color: #687b8b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.yeupsi-location-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.yeupsi-location-list span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 15px;
+    color: #274458;
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 800;
+    border: 1px solid rgba(0, 104, 176, 0.09);
+    border-radius: 50px;
+    background: #f3f8fb;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.yeupsi-location-list span:hover {
+    color: #ffffff;
+    border-color: var(--ye-blue);
+    background: var(--ye-blue);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeupsi-heading h2 {
+        font-size: 41px;
+    }
+
+    .yeupsi-main-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(340px, 0.86fr);
+    }
+
+    .yeupsi-importance-card {
+        padding: 35px;
+    }
+
+    .yeupsi-process-card {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeupsi-section {
+        padding: 85px 0;
+    }
+
+    .yeupsi-heading {
+        margin-bottom: 48px;
+    }
+
+    .yeupsi-heading h2 {
+        font-size: 37px;
+    }
+
+    .yeupsi-main-layout {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    .yeupsi-location-card {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeupsi-benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsi-importance-card,
+    .yeupsi-process-card {
+        padding: 30px 25px;
+    }
+
+    .yeupsi-card-heading h3 {
+        font-size: 29px;
+    }
+
+    .yeupsi-location-card {
+        padding: 32px 28px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeupsi-section {
+        padding: 70px 0;
+    }
+
+    .yeupsi-heading {
+        margin-bottom: 40px;
+    }
+
+    .yeupsi-heading h2 {
+        font-size: 30px;
+    }
+
+    .yeupsi-heading p {
+        font-size: 14px;
+    }
+
+    .yeupsi-importance-card,
+    .yeupsi-process-card {
+        padding: 27px 19px;
+        border-radius: 22px;
+    }
+
+    .yeupsi-card-heading h3 {
+        font-size: 25px;
+    }
+
+    .yeupsi-main-description {
+        font-size: 13px;
+    }
+
+    .yeupsi-benefit-item {
+        grid-template-columns: 39px minmax(0, 1fr);
+        min-height: 62px;
+        padding: 10px 12px;
+    }
+
+    .yeupsi-benefit-item span {
+        width: 39px;
+        height: 39px;
+    }
+
+    .yeupsi-process-heading h3 {
+        font-size: 26px;
+    }
+
+    .yeupsi-process-item {
+        grid-template-columns: 43px minmax(0, 1fr);
+        padding: 15px;
+    }
+
+    .yeupsi-process-number {
+        width: 43px;
+        height: 43px;
+        border-radius: 13px;
+    }
+
+    .yeupsi-location-card {
+        padding: 27px 21px;
+        border-radius: 22px;
+    }
+
+    .yeupsi-location-content h3 {
+        font-size: 24px;
+    }
+
+    .yeupsi-location-list span {
+        min-height: 37px;
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yeupsi-benefit-item,
+    .yeupsi-process-item,
+    .yeupsi-location-list span {
+        transition: none;
+    }
+}
+
+/* =========================================
+   Battery Replacement Service Section
+   Unique Prefix: yebr-
+========================================= */
+
+.yebr-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 8% 16%,
+            rgba(0, 104, 176, 0.08),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 93% 84%,
+            rgba(45, 179, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fc 0%,
+            #ffffff 48%,
+            #eef6fb 100%
+        );
+}
+
+.yebr-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================================
+   Background Decoration
+========================================= */
+
+.yebr-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.42;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 10%,
+        #000 90%,
+        transparent
+    );
+}
+
+.yebr-shape {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yebr-shape-left {
+    top: 140px;
+    left: -155px;
+    width: 320px;
+    height: 320px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yebr-shape-right {
+    right: -135px;
+    bottom: 100px;
+    width: 285px;
+    height: 285px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Heading
+========================================= */
+
+.yebr-heading {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yebr-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    padding: 9px 18px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.13);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yebr-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yebr-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yebr-heading p {
+    max-width: 670px;
+    margin: 0 auto;
+    color: #687b8b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Main Grid
+========================================= */
+
+.yebr-main-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(370px, 0.98fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* =========================================
+   Warning Signs Card
+========================================= */
+
+.yebr-signs-card {
+    position: relative;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f5f9fc 100%
+        );
+    box-shadow:
+        0 22px 55px rgba(8, 40, 67, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yebr-signs-card::before {
+    content: "";
+    position: absolute;
+    top: -95px;
+    right: -95px;
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.045);
+}
+
+.yebr-card-heading,
+.yebr-sign-list,
+.yebr-sign-note {
+    position: relative;
+    z-index: 2;
+}
+
+.yebr-small-label {
+    display: block;
+    margin-bottom: 11px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yebr-card-heading h3 {
+    margin: 0 0 17px;
+    color: #0d273b;
+    font-size: 34px;
+    line-height: 1.28;
+    font-weight: 900;
+}
+
+.yebr-card-heading h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yebr-card-heading p {
+    margin: 0;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Signs Grid */
+
+.yebr-sign-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 27px;
+}
+
+.yebr-sign-item {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    min-height: 68px;
+    padding: 12px 14px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yebr-sign-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 104, 176, 0.19);
+    box-shadow: 0 13px 27px rgba(8, 40, 67, 0.08);
+}
+
+.yebr-sign-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 900;
+    border-radius: 13px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue)
+    );
+}
+
+.yebr-sign-item strong {
+    color: #284357;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 900;
+}
+
+/* Important Note */
+
+.yebr-sign-note {
+    margin-top: 22px;
+    padding: 19px 20px;
+    border-left: 4px solid var(--ye-blue);
+    border-radius: 0 16px 16px 0;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yebr-sign-note span {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.yebr-sign-note p {
+    margin: 0;
+    color: #536b7d;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   Evaluation Process Card
+========================================= */
+
+.yebr-process-card {
+    position: relative;
+    padding: 42px 35px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            rgba(55, 184, 255, 0.20),
+            transparent 30%
+        ),
+        linear-gradient(
+            150deg,
+            #03101c 0%,
+            #082d49 54%,
+            #020a11 100%
+        );
+    box-shadow: 0 27px 65px rgba(4, 29, 47, 0.23);
+}
+
+.yebr-process-card::before {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: -110px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(73, 190, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 32px rgba(62, 184, 255, 0.025),
+        0 0 0 65px rgba(62, 184, 255, 0.015);
+}
+
+.yebr-process-heading,
+.yebr-process-list {
+    position: relative;
+    z-index: 2;
+}
+
+.yebr-process-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4ebaff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yebr-process-heading h3 {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-size: 31px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yebr-process-heading h3 span {
+    display: block;
+    color: #43b7fb;
+}
+
+.yebr-process-heading p {
+    margin: 0;
+    color: rgba(222, 237, 247, 0.68);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Process Steps */
+
+.yebr-process-list {
+    display: grid;
+    gap: 13px;
+    margin-top: 27px;
+}
+
+.yebr-process-item {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: flex-start;
+    gap: 14px;
+    padding: 17px;
+    border: 1px solid rgba(255, 255, 255, 0.085);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
+}
+
+.yebr-process-item:hover {
+    transform: translateX(5px);
+    border-color: rgba(61, 180, 255, 0.26);
+    background: rgba(44, 168, 247, 0.09);
+}
+
+.yebr-process-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    border-radius: 15px;
+    background: linear-gradient(
+        135deg,
+        #0875c3,
+        #36b5ff
+    );
+    box-shadow: 0 11px 22px rgba(0, 131, 221, 0.24);
+}
+
+.yebr-process-item h4 {
+    margin: 0 0 6px;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+.yebr-process-item p {
+    margin: 0;
+    color: rgba(218, 234, 245, 0.64);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   Applications
+========================================= */
+
+.yebr-applications-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(300px, 0.38fr) minmax(0, 0.62fr);
+    gap: 35px;
+    align-items: center;
+    margin-top: 28px;
+    padding: 38px 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow:
+        0 20px 50px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yebr-applications-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: linear-gradient(
+        to bottom,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+}
+
+.yebr-applications-content,
+.yebr-applications-list {
+    position: relative;
+    z-index: 2;
+}
+
+.yebr-applications-label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yebr-applications-content h3 {
+    margin: 0 0 13px;
+    color: #0d273b;
+    font-size: 28px;
+    line-height: 1.32;
+    font-weight: 900;
+}
+
+.yebr-applications-content h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yebr-applications-content p {
+    margin: 0;
+    color: #687b8b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.yebr-applications-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.yebr-applications-list span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 15px;
+    color: #274458;
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 800;
+    border: 1px solid rgba(0, 104, 176, 0.09);
+    border-radius: 50px;
+    background: #f3f8fb;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.yebr-applications-list span:hover {
+    color: #ffffff;
+    border-color: var(--ye-blue);
+    background: var(--ye-blue);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yebr-heading h2 {
+        font-size: 41px;
+    }
+
+    .yebr-main-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(350px, 0.9fr);
+    }
+
+    .yebr-signs-card {
+        padding: 35px;
+    }
+
+    .yebr-process-card {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yebr-section {
+        padding: 85px 0;
+    }
+
+    .yebr-heading {
+        margin-bottom: 48px;
+    }
+
+    .yebr-heading h2 {
+        font-size: 37px;
+    }
+
+    .yebr-main-grid {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    .yebr-applications-card {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yebr-sign-list {
+        grid-template-columns: 1fr;
+    }
+
+    .yebr-signs-card,
+    .yebr-process-card {
+        padding: 30px 25px;
+    }
+
+    .yebr-card-heading h3 {
+        font-size: 29px;
+    }
+
+    .yebr-applications-card {
+        padding: 32px 28px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yebr-section {
+        padding: 70px 0;
+    }
+
+    .yebr-heading {
+        margin-bottom: 40px;
+    }
+
+    .yebr-heading h2 {
+        font-size: 30px;
+    }
+
+    .yebr-heading p {
+        font-size: 14px;
+    }
+
+    .yebr-signs-card,
+    .yebr-process-card {
+        padding: 27px 19px;
+        border-radius: 22px;
+    }
+
+    .yebr-card-heading h3 {
+        font-size: 25px;
+    }
+
+    .yebr-sign-item {
+        grid-template-columns: 39px minmax(0, 1fr);
+        min-height: 62px;
+        padding: 10px 12px;
+    }
+
+    .yebr-sign-number {
+        width: 39px;
+        height: 39px;
+    }
+
+    .yebr-process-heading h3 {
+        font-size: 26px;
+    }
+
+    .yebr-process-item {
+        grid-template-columns: 43px minmax(0, 1fr);
+        padding: 15px;
+    }
+
+    .yebr-process-number {
+        width: 43px;
+        height: 43px;
+        border-radius: 13px;
+    }
+
+    .yebr-applications-card {
+        padding: 27px 21px;
+        border-radius: 22px;
+    }
+
+    .yebr-applications-content h3 {
+        font-size: 24px;
+    }
+
+    .yebr-applications-list span {
+        min-height: 37px;
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yebr-sign-item,
+    .yebr-process-item,
+    .yebr-applications-list span {
+        transition: none;
+    }
+}
+
+/* =========================================
+   UPS Maintenance Service Section
+   Unique Prefix: yeupsm-
+========================================= */
+
+.yeupsm-section {
+    position: relative;
+    padding: 105px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 8% 18%,
+            rgba(0, 104, 176, 0.08),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 93% 84%,
+            rgba(48, 181, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fc 0%,
+            #ffffff 49%,
+            #eef6fb 100%
+        );
+}
+
+.yeupsm-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================================
+   Background
+========================================= */
+
+.yeupsm-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.42;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 10%,
+        #000 90%,
+        transparent
+    );
+}
+
+.yeupsm-shape {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeupsm-shape-left {
+    top: 140px;
+    left: -155px;
+    width: 325px;
+    height: 325px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeupsm-shape-right {
+    right: -135px;
+    bottom: 90px;
+    width: 285px;
+    height: 285px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Main Heading
+========================================= */
+
+.yeupsm-heading {
+    max-width: 810px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yeupsm-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    padding: 9px 18px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.13);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeupsm-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeupsm-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeupsm-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #687b8b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Top Layout
+========================================= */
+
+.yeupsm-top-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(380px, 0.98fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* =========================================
+   Importance Card
+========================================= */
+
+.yeupsm-importance-card {
+    position: relative;
+    padding: 43px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f5f9fc 100%
+        );
+    box-shadow:
+        0 22px 55px rgba(8, 40, 67, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsm-importance-card::before {
+    content: "";
+    position: absolute;
+    top: -95px;
+    right: -95px;
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.045);
+}
+
+.yeupsm-card-label {
+    position: relative;
+    z-index: 2;
+    display: block;
+    margin-bottom: 11px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsm-importance-card h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 19px;
+    color: #0d273b;
+    font-size: 34px;
+    line-height: 1.28;
+    font-weight: 900;
+}
+
+.yeupsm-importance-card h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeupsm-importance-card > p {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 16px;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Highlight Strip */
+
+.yeupsm-highlight-strip {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 27px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: rgba(0, 104, 176, 0.08);
+}
+
+.yeupsm-highlight-strip > div {
+    padding: 18px 16px;
+    background: #ffffff;
+}
+
+.yeupsm-highlight-strip strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #15364e;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.yeupsm-highlight-strip span {
+    display: block;
+    color: #788b99;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   Applications Card
+========================================= */
+
+.yeupsm-applications-card {
+    position: relative;
+    padding: 42px 35px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            rgba(55, 184, 255, 0.2),
+            transparent 30%
+        ),
+        linear-gradient(
+            150deg,
+            #03101c 0%,
+            #082d49 54%,
+            #020a11 100%
+        );
+    box-shadow: 0 27px 65px rgba(4, 29, 47, 0.23);
+}
+
+.yeupsm-applications-card::before {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: -105px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(73, 190, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 32px rgba(62, 184, 255, 0.025),
+        0 0 0 65px rgba(62, 184, 255, 0.015);
+}
+
+.yeupsm-applications-heading,
+.yeupsm-application-list {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsm-dark-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4ebaff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsm-applications-heading h3 {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-size: 31px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeupsm-applications-heading h3 span {
+    display: block;
+    color: #43b7fb;
+}
+
+.yeupsm-applications-heading p {
+    margin: 0;
+    color: rgba(222, 237, 247, 0.68);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Application List */
+
+.yeupsm-application-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.yeupsm-application-item {
+    display: grid;
+    grid-template-columns: 39px minmax(0, 1fr);
+    align-items: center;
+    gap: 11px;
+    min-height: 62px;
+    padding: 11px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.085);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
+}
+
+.yeupsm-application-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(61, 180, 255, 0.26);
+    background: rgba(44, 168, 247, 0.09);
+}
+
+.yeupsm-application-item span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 900;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #0875c3,
+        #36b5ff
+    );
+}
+
+.yeupsm-application-item strong {
+    color: rgba(241, 248, 253, 0.9);
+    font-size: 12px;
+    line-height: 1.45;
+    font-weight: 800;
+}
+
+/* =========================================
+   Maintenance Checking Card
+========================================= */
+
+.yeupsm-checking-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(300px, 0.34fr) minmax(0, 0.66fr);
+    gap: 36px;
+    align-items: center;
+    margin-top: 28px;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background: #ffffff;
+    box-shadow:
+        0 21px 52px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeupsm-checking-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: linear-gradient(
+        to bottom,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+}
+
+.yeupsm-checking-content,
+.yeupsm-check-grid {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsm-checking-content h3 {
+    margin: 0 0 14px;
+    color: #0d273b;
+    font-size: 30px;
+    line-height: 1.32;
+    font-weight: 900;
+}
+
+.yeupsm-checking-content h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeupsm-checking-content p {
+    margin: 0;
+    color: #687b8b;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+/* Checking Items */
+
+.yeupsm-check-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.yeupsm-check-item {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    min-height: 58px;
+    padding: 10px 12px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 15px;
+    background: #f5f9fc;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.yeupsm-check-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 104, 176, 0.18);
+    background: #ffffff;
+    box-shadow: 0 11px 23px rgba(8, 40, 67, 0.07);
+}
+
+.yeupsm-check-item span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    color: var(--ye-blue);
+    font-size: 8px;
+    font-weight: 900;
+    border-radius: 10px;
+    background: rgba(0, 104, 176, 0.09);
+}
+
+.yeupsm-check-item strong {
+    color: #294458;
+    font-size: 11px;
+    line-height: 1.45;
+    font-weight: 800;
+}
+
+/* =========================================
+   Benefits Card
+========================================= */
+
+.yeupsm-benefits-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(280px, 0.34fr) minmax(0, 0.66fr);
+    gap: 40px;
+    align-items: center;
+    margin-top: 28px;
+    padding: 42px;
+    overflow: hidden;
+    border-radius: 28px;
+    background:
+        linear-gradient(
+            135deg,
+            #06243c 0%,
+            #083957 55%,
+            var(--ye-blue) 150%
+        );
+    box-shadow: 0 24px 58px rgba(4, 31, 51, 0.2);
+}
+
+.yeupsm-benefits-card::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -80px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.yeupsm-benefits-heading,
+.yeupsm-benefits-content {
+    position: relative;
+    z-index: 2;
+}
+
+.yeupsm-benefits-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #5ec3ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeupsm-benefits-heading h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 29px;
+    line-height: 1.32;
+    font-weight: 900;
+}
+
+.yeupsm-benefits-heading h3 span {
+    display: block;
+    color: #54bfff;
+}
+
+.yeupsm-benefits-content {
+    padding-left: 28px;
+    border-left: 2px solid rgba(76, 190, 255, 0.3);
+}
+
+.yeupsm-benefits-content p {
+    margin: 0 0 16px;
+    color: rgba(226, 239, 248, 0.72);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.yeupsm-benefits-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeupsm-heading h2 {
+        font-size: 41px;
+    }
+
+    .yeupsm-top-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(350px, 0.92fr);
+    }
+
+    .yeupsm-check-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeupsm-section {
+        padding: 85px 0;
+    }
+
+    .yeupsm-heading {
+        margin-bottom: 48px;
+    }
+
+    .yeupsm-heading h2 {
+        font-size: 37px;
+    }
+
+    .yeupsm-top-layout {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    .yeupsm-checking-card,
+    .yeupsm-benefits-card {
+        grid-template-columns: 1fr;
+        max-width: 780px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .yeupsm-benefits-content {
+        padding-top: 22px;
+        padding-left: 0;
+        border-top: 2px solid rgba(76, 190, 255, 0.3);
+        border-left: 0;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeupsm-highlight-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsm-checking-card {
+        padding: 34px 28px;
+    }
+
+    .yeupsm-check-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .yeupsm-benefits-card {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeupsm-section {
+        padding: 70px 0;
+    }
+
+    .yeupsm-heading {
+        margin-bottom: 40px;
+    }
+
+    .yeupsm-heading h2 {
+        font-size: 30px;
+    }
+
+    .yeupsm-heading p {
+        font-size: 14px;
+    }
+
+    .yeupsm-importance-card,
+    .yeupsm-applications-card {
+        padding: 27px 20px;
+        border-radius: 22px;
+    }
+
+    .yeupsm-importance-card h3 {
+        font-size: 25px;
+    }
+
+    .yeupsm-applications-heading h3 {
+        font-size: 25px;
+    }
+
+    .yeupsm-application-list {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsm-checking-card {
+        padding: 28px 21px;
+        border-radius: 22px;
+    }
+
+    .yeupsm-checking-content h3 {
+        font-size: 25px;
+    }
+
+    .yeupsm-check-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .yeupsm-benefits-card {
+        padding: 30px 22px;
+        border-radius: 22px;
+    }
+
+    .yeupsm-benefits-heading h3 {
+        font-size: 25px;
+    }
+
+    .yeupsm-benefits-content p {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yeupsm-application-item,
+    .yeupsm-check-item {
+        transition: none;
+    }
+}
+
+/* =========================================
+   UPS AMC Service Section
+   Unique Prefix: yeamc-
+========================================= */
+
+.yeamc-section {
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 7% 16%,
+            rgba(0, 104, 176, 0.08),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 93% 84%,
+            rgba(45, 179, 255, 0.07),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #f4f9fc 0%,
+            #ffffff 49%,
+            #eef6fb 100%
+        );
+}
+
+.yeamc-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================================
+   Background Decorations
+========================================= */
+
+.yeamc-grid-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.42;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 104, 176, 0.035) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        #000 10%,
+        #000 90%,
+        transparent
+    );
+}
+
+.yeamc-shape {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.yeamc-shape-left {
+    top: 145px;
+    left: -160px;
+    width: 325px;
+    height: 325px;
+    background: rgba(0, 104, 176, 0.04);
+}
+
+.yeamc-shape-right {
+    right: -135px;
+    bottom: 95px;
+    width: 285px;
+    height: 285px;
+    border: 55px solid rgba(0, 104, 176, 0.035);
+}
+
+/* =========================================
+   Section Heading
+========================================= */
+
+.yeamc-heading {
+    max-width: 810px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.yeamc-heading-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    padding: 9px 18px;
+    color: var(--ye-blue);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid rgba(0, 104, 176, 0.13);
+    border-radius: 50px;
+    background: rgba(0, 104, 176, 0.055);
+}
+
+.yeamc-heading h2 {
+    margin: 0 0 18px;
+    color: #0b1d2f;
+    font-size: 46px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.yeamc-heading h2 span {
+    color: var(--ye-blue);
+}
+
+.yeamc-heading p {
+    max-width: 690px;
+    margin: 0 auto;
+    color: #687b8b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   Top Layout
+========================================= */
+
+.yeamc-top-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(390px, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* =========================================
+   Importance Card
+========================================= */
+
+.yeamc-importance-card {
+    position: relative;
+    padding: 43px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f5f9fc 100%
+        );
+    box-shadow:
+        0 22px 55px rgba(8, 40, 67, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeamc-importance-card::before {
+    content: "";
+    position: absolute;
+    top: -95px;
+    right: -95px;
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    background: rgba(0, 104, 176, 0.045);
+}
+
+.yeamc-card-label {
+    position: relative;
+    z-index: 2;
+    display: block;
+    margin-bottom: 11px;
+    color: var(--ye-blue);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeamc-importance-card h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 19px;
+    color: #0d273b;
+    font-size: 34px;
+    line-height: 1.28;
+    font-weight: 900;
+}
+
+.yeamc-importance-card h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeamc-importance-card > p {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 16px;
+    color: #657989;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Risk Grid */
+
+.yeamc-risk-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 27px;
+}
+
+.yeamc-risk-item {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    min-height: 68px;
+    padding: 12px 14px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeamc-risk-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 104, 176, 0.19);
+    box-shadow: 0 13px 27px rgba(8, 40, 67, 0.08);
+}
+
+.yeamc-risk-item span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 900;
+    border-radius: 13px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue)
+    );
+}
+
+.yeamc-risk-item strong {
+    color: #284357;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 900;
+}
+
+/* =========================================
+   Included Card
+========================================= */
+
+.yeamc-included-card {
+    position: relative;
+    padding: 42px 35px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            rgba(55, 184, 255, 0.2),
+            transparent 30%
+        ),
+        linear-gradient(
+            150deg,
+            #03101c 0%,
+            #082d49 54%,
+            #020a11 100%
+        );
+    box-shadow: 0 27px 65px rgba(4, 29, 47, 0.23);
+}
+
+.yeamc-included-card::before {
+    content: "";
+    position: absolute;
+    right: -105px;
+    bottom: -110px;
+    width: 255px;
+    height: 255px;
+    border: 1px solid rgba(73, 190, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 32px rgba(62, 184, 255, 0.025),
+        0 0 0 65px rgba(62, 184, 255, 0.015);
+}
+
+.yeamc-included-heading,
+.yeamc-included-list,
+.yeamc-contract-note {
+    position: relative;
+    z-index: 2;
+}
+
+.yeamc-dark-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4ebaff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.yeamc-included-heading h3 {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-size: 31px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+.yeamc-included-heading h3 span {
+    display: block;
+    color: #43b7fb;
+}
+
+.yeamc-included-heading p {
+    margin: 0;
+    color: rgba(222, 237, 247, 0.68);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Included Items */
+
+.yeamc-included-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.yeamc-included-item {
+    display: grid;
+    grid-template-columns: 43px minmax(0, 1fr);
+    gap: 12px;
+    align-items: flex-start;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.085);
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.05);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease;
+}
+
+.yeamc-included-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(61, 180, 255, 0.26);
+    background: rgba(44, 168, 247, 0.09);
+}
+
+.yeamc-included-item > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 900;
+    border-radius: 13px;
+    background: linear-gradient(
+        135deg,
+        #0875c3,
+        #36b5ff
+    );
+}
+
+.yeamc-included-item h4 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+.yeamc-included-item p {
+    margin: 0;
+    color: rgba(218, 234, 245, 0.62);
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+/* Contract Notice */
+
+.yeamc-contract-note {
+    margin-top: 22px;
+    padding: 18px 19px;
+    border-left: 4px solid #45b8ff;
+    border-radius: 0 16px 16px 0;
+    background: rgba(62, 184, 255, 0.09);
+}
+
+.yeamc-contract-note span {
+    display: block;
+    margin-bottom: 6px;
+    color: #56c0ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.yeamc-contract-note p {
+    margin: 0;
+    color: rgba(224, 238, 247, 0.72);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   UPS Systems Card
+========================================= */
+
+.yeamc-systems-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(300px, 0.38fr) minmax(0, 0.62fr);
+    gap: 40px;
+    align-items: center;
+    margin-top: 28px;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid rgba(8, 61, 98, 0.09);
+    border-radius: 30px;
+    background: #ffffff;
+    box-shadow:
+        0 21px 52px rgba(8, 40, 67, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.yeamc-systems-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 5px;
+    background: linear-gradient(
+        to bottom,
+        #06243c,
+        var(--ye-blue),
+        #35b4ff
+    );
+}
+
+.yeamc-systems-content,
+.yeamc-systems-grid {
+    position: relative;
+    z-index: 2;
+}
+
+.yeamc-systems-content h3 {
+    margin: 0 0 14px;
+    color: #0d273b;
+    font-size: 30px;
+    line-height: 1.32;
+    font-weight: 900;
+}
+
+.yeamc-systems-content h3 span {
+    display: block;
+    color: var(--ye-blue);
+}
+
+.yeamc-systems-content p {
+    margin: 0;
+    color: #687b8b;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+/* System Grid */
+
+.yeamc-systems-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.yeamc-system-item {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    min-height: 80px;
+    padding: 14px 16px;
+    border: 1px solid rgba(0, 104, 176, 0.08);
+    border-radius: 18px;
+    background: #f5f9fc;
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.yeamc-system-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 104, 176, 0.18);
+    background: #ffffff;
+    box-shadow: 0 13px 28px rgba(8, 40, 67, 0.08);
+}
+
+.yeamc-system-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    border-radius: 15px;
+    background: linear-gradient(
+        135deg,
+        #06243c,
+        var(--ye-blue)
+    );
+    box-shadow: 0 10px 21px rgba(0, 104, 176, 0.18);
+}
+
+.yeamc-system-item small {
+    display: block;
+    margin-bottom: 4px;
+    color: #8494a0;
+    font-size: 9px;
+    line-height: 1.4;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.yeamc-system-item h4 {
+    margin: 0;
+    color: #17364d;
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 900;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .yeamc-heading h2 {
+        font-size: 41px;
+    }
+
+    .yeamc-top-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(360px, 0.95fr);
+    }
+
+    .yeamc-included-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .yeamc-section {
+        padding: 85px 0;
+    }
+
+    .yeamc-heading {
+        margin-bottom: 48px;
+    }
+
+    .yeamc-heading h2 {
+        font-size: 37px;
+    }
+
+    .yeamc-top-layout {
+        grid-template-columns: 1fr;
+        max-width: 790px;
+        margin: 0 auto;
+    }
+
+    .yeamc-included-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .yeamc-systems-card {
+        grid-template-columns: 1fr;
+        max-width: 790px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yeamc-risk-grid,
+    .yeamc-included-list,
+    .yeamc-systems-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .yeamc-importance-card,
+    .yeamc-included-card {
+        padding: 32px 27px;
+    }
+
+    .yeamc-systems-card {
+        padding: 34px 28px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .yeamc-section {
+        padding: 70px 0;
+    }
+
+    .yeamc-heading {
+        margin-bottom: 40px;
+    }
+
+    .yeamc-heading h2 {
+        font-size: 30px;
+    }
+
+    .yeamc-heading p {
+        font-size: 14px;
+    }
+
+    .yeamc-importance-card,
+    .yeamc-included-card {
+        padding: 27px 20px;
+        border-radius: 22px;
+    }
+
+    .yeamc-importance-card h3 {
+        font-size: 25px;
+    }
+
+    .yeamc-included-heading h3 {
+        font-size: 25px;
+    }
+
+    .yeamc-risk-item {
+        grid-template-columns: 39px minmax(0, 1fr);
+        min-height: 62px;
+        padding: 10px 12px;
+    }
+
+    .yeamc-risk-item span {
+        width: 39px;
+        height: 39px;
+    }
+
+    .yeamc-included-item {
+        grid-template-columns: 40px minmax(0, 1fr);
+        padding: 13px;
+    }
+
+    .yeamc-included-item > span {
+        width: 40px;
+        height: 40px;
+    }
+
+    .yeamc-systems-card {
+        padding: 28px 21px;
+        border-radius: 22px;
+    }
+
+    .yeamc-systems-content h3 {
+        font-size: 25px;
+    }
+
+    .yeamc-system-item {
+        grid-template-columns: 46px minmax(0, 1fr);
+        min-height: 72px;
+        padding: 12px 14px;
+    }
+
+    .yeamc-system-number {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yeamc-risk-item,
+    .yeamc-included-item,
+    .yeamc-system-item {
         transition: none;
     }
 }

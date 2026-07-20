@@ -63,3 +63,86 @@ document.addEventListener("DOMContentLoaded", function () {
         true
     );
 });
+
+
+// type of product detail tab
+document.addEventListener("DOMContentLoaded", function () {
+    const tabButtons = document.querySelectorAll(".yeut-tab-button");
+    const tabPanels = document.querySelectorAll(".yeut-tab-panel");
+
+    tabButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+            const targetId = button.getAttribute("data-target");
+            const targetPanel = document.getElementById(targetId);
+
+            if (!targetPanel) {
+                return;
+            }
+
+            tabButtons.forEach(function (item) {
+                item.classList.remove("active");
+                item.setAttribute("aria-selected", "false");
+            });
+
+            tabPanels.forEach(function (panel) {
+                panel.classList.remove("active");
+                panel.hidden = true;
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-selected", "true");
+
+            targetPanel.hidden = false;
+            targetPanel.classList.add("active");
+        });
+    });
+
+    /* Keyboard navigation */
+    tabButtons.forEach(function (button, index) {
+        button.addEventListener("keydown", function (event) {
+            let nextIndex = index;
+
+            if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+                nextIndex = (index + 1) % tabButtons.length;
+            } else if (
+                event.key === "ArrowUp" ||
+                event.key === "ArrowLeft"
+            ) {
+                nextIndex =
+                    (index - 1 + tabButtons.length) %
+                    tabButtons.length;
+            } else {
+                return;
+            }
+
+            event.preventDefault();
+            tabButtons[nextIndex].focus();
+            tabButtons[nextIndex].click();
+        });
+    });
+});
+
+
+// faqs product detail
+document.addEventListener("DOMContentLoaded", function () {
+    const faqItems = document.querySelectorAll(".yeufaq-item");
+
+    faqItems.forEach(function (item) {
+        const button = item.querySelector(".yeufaq-question");
+        const answer = item.querySelector(".yeufaq-answer");
+
+        button.addEventListener("click", function () {
+            const isActive = item.classList.contains("active");
+
+            faqItems.forEach(function (faq) {
+                faq.classList.remove("active");
+                faq.querySelector(".yeufaq-answer").style.display = "none";
+            });
+
+            if (!isActive) {
+                item.classList.add("active");
+                answer.style.display = "block";
+            }
+        });
+    });
+});
